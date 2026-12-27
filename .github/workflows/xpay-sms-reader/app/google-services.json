@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "796858719657",
+    "firebase_url": "https://xpay-f1ebb-default-rtdb.firebaseio.com",
+    "project_id": "xpay-f1ebb",
+    "storage_bucket": "xpay-f1ebb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:796858719657:android:a689757d322b9b25b4b8b8",
+        "android_client_info": {
+          "package_name": "com.example.xpaysmsgateway"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "796858719657-mik921qd53l1kib44v4i2a8bf0pvofnd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu3qYY76UKPs6iWsdltOwb41HyRv-lEgI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "796858719657-mik921qd53l1kib44v4i2a8bf0pvofnd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:796858719657:android:6cbae296715d333bb4b8b8",
+        "android_client_info": {
+          "package_name": "com.xpay.smsreader"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "796858719657-mik921qd53l1kib44v4i2a8bf0pvofnd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu3qYY76UKPs6iWsdltOwb41HyRv-lEgI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "796858719657-mik921qd53l1kib44v4i2a8bf0pvofnd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
